@@ -1,0 +1,7 @@
+#Libraries
+numpy
+pandas
+matplotlib
+scikit-learn
+seaborn
+ipykernel
